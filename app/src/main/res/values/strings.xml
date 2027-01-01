@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lịch Nhà Mình</string>
+    <string name="notification_channel_morning">Bản tin buổi sáng</string>
+    <string name="notification_channel_morning_desc">Thông báo và đọc giờ, lịch âm dương, thời tiết và thời khóa biểu mỗi sáng</string>
+    <string name="notification_channel_playback">Đang đọc bản tin</string>
+    <string name="notification_channel_playback_desc">Hiển thị trong lúc ứng dụng đang phát giọng nói</string>
+</resources>

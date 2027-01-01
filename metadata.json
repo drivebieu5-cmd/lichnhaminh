@@ -1,0 +1,6 @@
+{
+  "name": "Lịch Nhà Mình",
+  "description": "Ứng dụng gia đình nhẹ và tiết kiệm pin: tự động đọc giờ, lịch âm/dương, thời tiết Quảng Ngãi 10 ngày và thời khóa biểu hai con mỗi buổi sáng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
